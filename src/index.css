@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #f4ece2; /* cream */
+    --foreground: #3b2a20; /* espresso */
+
+    --card: #f4ece2;
+    --card-foreground: #3b2a20;
+
+    --popover: #f4ece2;
+    --popover-foreground: #3b2a20;
+
+    --primary: #3b2a20; /* espresso */
+    --primary-foreground: #f4ece2; /* cream */
+
+    --secondary: #c2703d; /* copper */
+    --secondary-foreground: #f4ece2;
+
+    --muted: #e3dacd; /* slightly darker cream */
+    --muted-foreground: #5e4d44; /* darker espresso */
+
+    --accent: #c2703d; /* copper */
+    --accent-foreground: #f4ece2;
+
+    --destructive: #c23d3d;
+    --destructive-foreground: #f4ece2;
+
+    --border: #d8cdbf;
+    --input: #d8cdbf;
+    --ring: #c2703d; /* copper */
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: #3b2a20; /* espresso */
+    --foreground: #f4ece2; /* cream */
+
+    --card: #3b2a20;
+    --card-foreground: #f4ece2;
+
+    --popover: #3b2a20;
+    --popover-foreground: #f4ece2;
+
+    --primary: #f4ece2; /* cream */
+    --primary-foreground: #3b2a20; /* espresso */
+
+    --secondary: #c2703d; /* copper */
+    --secondary-foreground: #3b2a20;
+
+    --muted: #4e3d33;
+    --muted-foreground: #bdaea0;
+
+    --accent: #c2703d;
+    --accent-foreground: #3b2a20;
+
+    --destructive: #df4d4d;
+    --destructive-foreground: #3b2a20;
+
+    --border: #524036;
+    --input: #524036;
+    --ring: #c2703d;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  
+  /* Smooth animations */
+  .transition-all-custom {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* Custom styles for our toast / scrollbars if needed */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 3px;
+}
